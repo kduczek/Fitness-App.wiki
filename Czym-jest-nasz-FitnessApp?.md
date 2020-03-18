@@ -1,0 +1,3 @@
+Nasza aplikacja powstała z myślą o osobach uczęszczających na siłownię zarówno okazjonalnie jak i regularnie. Jej celem jest współpraca z ćwiczącym. Wyjaśnię teraz na czym ta współpraca się opiera.
+
+Przede wszystkim aplikacja będzie proponowała użytkownikowi gotowe, przygotowane przez nas - twórców, plany treningowe co jest bardzo pomocne dla laików chodzących na siłownię. Bardziej zaawansowani użytkownicy również będą mieli coś dla siebie, ponieważ możliwe jest tworzenie zupełnie nowych, spersonalizowanych planów treningowych od podstaw. Można wybrać ćwiczenie oraz ilość powtórzeń i serii lub czas jego trwania. Następnie ćwiczenia można łączyć w plan treningowy.
