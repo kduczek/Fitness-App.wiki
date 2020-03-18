@@ -1,6 +1,6 @@
 Skład:
-Krystian Duczek
-Dominik Malesa
+Krystian Duczek,
+Dominik Malesa,
 Łukasz Justyński
 
 Technologia: Aplikacja mobilna Android
