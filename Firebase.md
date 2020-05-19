@@ -1,4 +1,4 @@
-Nasza aplikacja jest oparta na platformie Firebase należącej do Google. Platforma ta daje nam bardzo wiele korzyści. Oto te najważniejsze:
+## Nasza aplikacja jest oparta na platformie Firebase należącej do Google. Platforma ta daje nam bardzo wiele korzyści. Oto te najważniejsze:
 
 1. Logowanie
 Platforma posiada specjalny moduł odpowiadający za uwierzytelnianie użytkownika z mnóstwem sposobów do wyboru. W naszej aplikacji zdecydowaliśmy się na podstawowy sposób weryfikacji czyli email i hasło. Udostępnia nam też ona narzędzia do weryfikacji adresu email oraz resetowania hasła poprzez wysłanie maila z wcześniej przygotowanego szablonu ze specjalnie wygenerowanym linkiem do resetu lub potwierdzenia maila.
