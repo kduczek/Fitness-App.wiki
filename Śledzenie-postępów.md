@@ -1,0 +1,2 @@
+## Każdy użytkownik chciałby śledzić swoje postępy więc wyszliśmy na przeciw oczekiwaniom.
+W naszej aplikacji można monitorować swój progres za pomocą trzech Progres Bar'ów odpowiadających za obwód bicepsa, obwód pasa oraz wagę użytkownika. By możliwe było sprawdzenie postępów najpierw trzeba dodać swoją wagę i wymiary w zakładce Dodaj Dane a następnie aktualizować je w swoim Profilu i dążyć do upragnionych celów razem z naszą aplikacją.
