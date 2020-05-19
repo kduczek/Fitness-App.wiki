@@ -6,7 +6,7 @@ Platforma posiada specjalny moduł odpowiadający za uwierzytelnianie użytkowni
 2. Baza danych
 Firebase udostępnia nam możliwość skorzystania z Cloud Firestore czyli no-sql'owej bazy danych przeznaczonej do aplikacji mobilnych. jest ona intuicyjna i prosta w obsłudze co sprawiło, że praca z nią była czystą przyjemnością. Pozwala ona nam w bardzo wygodny sposób trzymać informacje o użytkowniku w postaci dokumentów.
 
-3.Przestrzeń na pliki użytkowników
+3. Przestrzeń na pliki użytkowników
 Firebase ma też w swojej ofercie przestrzeń na pliki użytkowników z której korzystamy przechowując zdjęcia profilowe naszych zarejestrowanych użytkowników. Przestrzeń ta jest prosta w obsłudze ponieważ można w niej tworzyć foldery jak w systemie Windows co zapewnia prostą i intuicyjną obsługę.
 
 4. Statystyki
